@@ -1,0 +1,26 @@
+{
+  "name": "aula-prisma",
+  "version": "1.0.0",
+  "description": "Projeto de Back-End em NodeJS com Prisma ORM",
+  "keywords": [
+    "NodeJS",
+    "SENAI",
+    "Javascript",
+    "Prisma",
+    "Backend"
+  ],
+  "license": "MIT",
+  "author": "Kevin Lima",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.16.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.16.2"
+  }
+}
